@@ -312,19 +312,24 @@
     });
   });
 
-  // With the cinematic intro on screen the pearl loader is redundant; with reduced motion the intro is skipped.
-  const introEl = document.getElementById('cinematicIntro');
-  if (introEl && window.matchMedia('(prefers-reduced-motion: reduce)').matches) introEl.remove();
-  if (introEl) { const l = document.getElementById('mp-loader'); l && l.remove(); }
   const loader = document.getElementById('mp-loader');
-  let loaderDone = false;
-  function hideLoader() {
-    if (loaderDone) return; loaderDone = true;
-    loader && loader.classList.add('is-done');
-    startHero();
+  // Full opening on the first visit of a session; a short fade afterwards. Click/tap skips it.
+  let firstVisit = true;
+  try { firstVisit = !sessionStorage.getItem('mp-intro'); sessionStorage.setItem('mp-intro', '1'); } catch (e) {}
+  if (loader && !firstVisit) loader.classList.add('is-quick');
+  const started = performance.now();
+  const minShow = firstVisit ? 2000 : 300;
+  let opened = false, heroStarted = false;
+  function openPage() {
+    if (opened) return; opened = true;
+    if (loader) { loader.classList.add('is-done'); setTimeout(() => loader.remove(), 1600); }
+    setTimeout(() => runHero(), 250);
   }
-  window.addEventListener('load', hideLoader);
-  setTimeout(hideLoader, 2200); // never hold the page hostage to a slow image
+  function runHero() { if (heroStarted) return; heroStarted = true; startHero(); }
+  const whenReady = () => setTimeout(openPage, Math.max(0, minShow - (performance.now() - started)));
+  if (document.readyState === 'complete') whenReady(); else window.addEventListener('load', whenReady);
+  setTimeout(openPage, 3500); // never hold the page hostage to a slow connection
+  if (loader) loader.addEventListener('click', openPage);
 
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let startHero = () => {};
@@ -338,8 +343,10 @@
     const mm = gsap.matchMedia();
     mm.add('(prefers-reduced-motion: no-preference)', () => {
       gsap.set('.hero-reveal', { y: 26, opacity: 0 });
-      startHero = () => gsap.to('.hero-reveal', { y: 0, opacity: 1, duration: 0.9, stagger: 0.1, ease: 'power3.out', delay: 0.15 });
-      if (loaderDone) startHero();
+      startHero = () => {
+        gsap.fromTo('#hero-bg', { scale: 1.24 }, { scale: 1.1, duration: 2.6, ease: 'power3.out' });
+        gsap.to('.hero-reveal', { y: 0, opacity: 1, duration: 1, stagger: 0.12, ease: 'power3.out', delay: 0.35 });
+      };
 
       document.querySelectorAll('.split-text').forEach(el => {
         ScrollTrigger.create({ trigger: el, start: 'top 90%', once: true, onEnter: () =>
