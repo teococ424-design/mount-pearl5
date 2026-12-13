@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth" x-data="pageShell()" :class="{ 'dark': darkMode }"
+      @scroll.window.throttle.100ms="onScroll()" @keydown.escape.window="mobileMenuOpen = false">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <script>
+    (function () { try { if (localStorage.getItem('mp-dark-mode') === 'true') document.documentElement.classList.add('dark'); } catch (e) {} })();
+  </script>
+
+  <title>Pensiunea Mountain Pearl | Confort Premium în Izvoare, Maramureș</title>
+  <meta name="description" content="Refugiul tău montan de lux în Izvoare, Maramureș. Piscină interioară încălzită, spa privat, terasă panoramică, camere elegante și bucate tradiționale. Rezervă direct la cel mai bun preț.">
+  <meta name="theme-color" content="#234032">
+  <link rel="canonical" href="https://teococ424-design.github.io/mount-pearl5/">
+  <link rel="alternate" hreflang="ro" href="https://teococ424-design.github.io/mount-pearl5/">
+  <link rel="alternate" hreflang="en" href="https://teococ424-design.github.io/mount-pearl5/en/">
+  <link rel="alternate" hreflang="x-default" href="https://teococ424-design.github.io/mount-pearl5/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:title" content="Pensiunea Mountain Pearl | Confort Premium în Izvoare, Maramureș">
+  <meta property="og:description" content="Refugiul tău montan de lux în Izvoare, Maramureș. Piscină interioară încălzită, spa privat, terasă panoramică, camere elegante și bucate tradiționale. Rezervă direct la cel mai bun preț.">
+  <meta property="og:image" content="https://teococ424-design.github.io/mount-pearl5/images/857924278.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23234032'/><circle cx='32' cy='32' r='13' fill='%23C8A96A'/><circle cx='27' cy='27' r='4' fill='%23F6F1EA' opacity='.7'/></svg>">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Pensiunea Mountain Pearl","description":"Refugiul tău montan de lux în Izvoare, Maramureș. Piscină interioară încălzită, spa privat, terasă panoramică, camere elegante și bucate tradiționale. Rezervă direct la cel mai bun preț.","url":"https://teococ424-design.github.io/mount-pearl5/","telephone":"+40 739 866 600","email":"office@mountainpearl.ro","image":"https://teococ424-design.github.io/mount-pearl5/images/857924278.jpg","priceRange":"€90+","address":{"@type":"PostalAddress","streetAddress":"Zona Turistică Izvoare nr. 10A","addressLocality":"Desești","addressRegion":"Maramureș","addressCountry":"RO"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Indoor pool","value":true},{"@type":"LocationFeatureSpecification","name":"Jacuzzi","value":true},{"@type":"LocationFeatureSpecification","name":"Sauna","value":true},{"@type":"LocationFeatureSpecification","name":"Restaurant","value":true},{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true}]}</script>
+
+  <link rel="preload" as="image" href="./images/pensiune-terrace-view.jpg">
+  <link rel="preload" as="font" type="font/woff2" href="./vendor/fonts/playfair-display-latin-600-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="./vendor/fonts.css">
+  <link rel="stylesheet" href="./css/site.css?v=mxlu33po">
+  <link rel="stylesheet" href="./css/tw.css?v=mxlu33po">
+  <link rel="stylesheet" href="./vendor/flatpickr.min.css">
+  <script src="./vendor/lucide.min.js"></script>
+  <script src="./vendor/gsap.min.js"></script>
+  <script src="./vendor/ScrollTrigger.min.js"></script>
+  <script src="./vendor/flatpickr.min.js"></script>
+  <script src="./vendor/flatpickr-ro.js"></script>
+  <script>window.MP = {"lang":"ro","t":{"nav_about":"Despre noi","nav_rooms":"Camere","nav_spa":"Wellness Spa","nav_dining":"Restaurant","nav_gallery":"Galerie","nav_attractions":"Atracții","nav_contact":"Contact","book":"Rezervă","book_now":"Rezervă acum","menu_open":"Deschide meniul","menu_close":"Închide meniul","theme":"Schimbă tema","lang_label":"Limba","skip":"Sari la conținut","plan_stay":"Planifică sejurul","explore_rooms":"Explorează camerele","scroll":"Derulează","qb_dates":"Check-in — Check-out","qb_dates_ph":"Alege datele","qb_guests":"Oaspeți","qb_check":"Verifică disponibilitatea","am_pool":"Piscină interioară încălzită","am_spa":"Jacuzzi & saună","am_restaurant":"Restaurant tradițional","am_terrace":"Terasă panoramică","am_wifi":"Wi-Fi de mare viteză","am_trails":"Trasee montane de la poartă","stat_rooms":"tipuri de camere","stat_spa":"zone wellness","stat_unesco":"monument UNESCO aproape","up_to":"Până la","guests_short":"pers.","from":"de la","per_night":"/ noapte","book_room":"Rezervă camera","pool":"Piscină","jacuzzi":"Jacuzzi","sauna":"Saună","local_cuisine":"Bucătărie locală","ambience":"Ambianță elegantă","ingredients":"Ingrediente premium","dishes":"Preparate","interior":"Restaurantul","breakfast":"Mic dejun","photos_in_collection":"fotografii în colecție","view_all_photos":"Vezi toate fotografiile","all":"Toate","cat_Exterior":"Exterior","cat_Rooms":"Camere","cat_Wellness":"Wellness","cat_Restaurant":"Restaurant","cat_Surroundings":"Împrejurimi","cat_Pension":"Interior","close":"Închide","prev":"Imaginea anterioară","next":"Imaginea următoare","open_image":"Deschide imaginea","our_location":"Locația noastră","show_map":"Afișează harta","map_note":"Harta se încarcă de la Google Maps.","open_maps":"Deschide în Google Maps","your_stay":"Sejurul tău","summary_title":"Detaliile sejurului","room":"Cameră","no_room":"Nicio cameră selectată","checkin":"Check-in","checkout":"Check-out","duration":"Durată","guests":"Oaspeți","breakfast_line":"Mic dejun tradițional","spa_line":"Spa & piscină privat","room_total":"Cazare","estimated_total":"Total estimativ","checkin_from":"Check-in de la","checkout_until":"Check-out până la","step_dates":"Perioada și oaspeții","step_room":"Alege camera","step_extras":"Servicii opționale","step_details":"Datele tale","dates_ph":"Alege perioada sejurului","fewer_guests":"Mai puțini oaspeți","more_guests":"Mai mulți oaspeți","pick_dates_first":"Alege datele pentru a vedea disponibilitatea și prețul total.","checking":"Verificăm disponibilitatea…","sold_out":"Indisponibilă","closed":"Indisponibilă în această perioadă","too_many":"Maximum {n} pers.","for_stay":"pentru {n}","available":"Disponibilă","breakfast_extra":"Mic dejun tradițional maramureșean","per_person_day":"/ pers. / zi","spa_extra":"Slot privat Spa & Piscină, 2 ore","flat":"o dată","full_name":"Nume complet","phone":"Telefon","email":"Adresă de e-mail","message":"Mesaj","optional":"(opțional)","message_ph":"Ora estimată a sosirii, cerințe speciale…","consent":"Sunt de acord cu","privacy":"Politica de confidențialitate","and":"și","terms":"Termenii și condițiile","submit_booking":"Trimite cererea de rezervare","sending":"Se trimite…","no_payment":"Nu se face nicio plată acum. Confirmăm în cel mult 24 de ore.","err_room":"Te rugăm să alegi o cameră disponibilă.","err_dates":"Te rugăm să alegi perioada sejurului.","err_fields":"Completează numele, un telefon valid și o adresă de e-mail validă.","err_consent":"Te rugăm să accepți politica de confidențialitate.","err_generic":"Ceva nu a mers. Încearcă din nou sau sună-ne.","err_unavailable":"Între timp camera a fost rezervată. Te rugăm alege alte date sau altă cameră.","err_min_nights":"Sejurul minim este de {n} nopți.","err_past":"Data de check-in nu poate fi în trecut.","success_title":"Cererea a fost trimisă!","success_text":"Mulțumim! Am primit cererea ta și revenim cu confirmarea în cel mult 24 de ore.","your_ref":"Numărul rezervării","new_booking":"Fă o altă rezervare","larger_groups":"Grup mai mare? Rezervă fiecare cameră separat sau sună-ne.","location":"Locație","direct_phone":"Telefon direct","email_address":"Adresă de e-mail","send_message":"Trimite-ne un mesaj","send":"Trimite mesajul","message_sent":"Mulțumim! Mesajul tău a fost trimis.","navigation":"Navigare","discover":"Descoperă Mountain Pearl","legal":"Legal","story":"Povestea pensiunii","rooms_suites":"Camere & Suite","experiences":"Experiențe în Maramureș","book_direct":"Rezervă direct","contact_location":"Contact & locație","rights":"Toate drepturile rezervate.","back_home":"Înapoi la site","static_title":"Aproape gata!","static_text":"Trimite-ne cererea cu un clic. Mesajul este deja completat cu toate detaliile, iar noi confirmăm disponibilitatea în cel mult 24 de ore.","send_email":"Trimite pe e-mail","send_whatsapp":"Trimite pe WhatsApp","static_note":"Disponibilitatea finală este confirmată de noi.","night_1":"noapte","night_few":"nopți","guest_1":"persoană","guest_few":"persoane"},"rooms":[{"slug":"deluxe-double","name":"Cameră Dublă Deluxe","capacity":2,"price":90,"weekend_price":null,"image":"./images/857927032.jpg"},{"slug":"deluxe-double-twin","name":"Cameră Deluxe dublă sau twin","capacity":2,"price":90,"weekend_price":null,"image":"./images/857927093.jpg"},{"slug":"deluxe-triple","name":"Cameră triplă de lux","capacity":3,"price":110,"weekend_price":null,"image":"./images/857927298.jpg"},{"slug":"king-balcony","name":"Cameră King cu balcon","capacity":2,"price":120,"weekend_price":null,"image":"./images/857926670.jpg"},{"slug":"triple-balcony","name":"Cameră triplă cu balcon","capacity":3,"price":125,"weekend_price":null,"image":"./images/857928581.jpg"},{"slug":"deluxe-twin-balcony","name":"Cameră dublă sau twin Deluxe cu balcon","capacity":2,"price":115,"weekend_price":null,"image":"./images/857927681.jpg"}],"static":true,"contact":{"email":"office@mountainpearl.ro","phone":"+40739866600"},"gallery":[{"id":1,"src":"./images/857924278.jpg","category":"Exterior","title":"Refugiul dintre brazi","alt":"Pensiunea Mountain Pearl înconjurată de pădure de brad"},{"id":2,"src":"./images/857925278.jpg","category":"Wellness","title":"Piscina interioară încălzită","alt":"Piscină interioară sub acoperiș de sticlă"},{"id":3,"src":"./images/857926670.jpg","category":"Rooms","title":"Camere & Suite","alt":"Cameră dublă luminoasă cu vedere spre pădure"},{"id":4,"src":"./images/857926376.jpg","category":"Restaurant","title":"Gastronomie","alt":"Sala de mese a restaurantului cu ferestre panoramice"},{"id":5,"src":"./images/421327978.jpg","category":"Surroundings","title":"Iarna la Izvoare","alt":"Brazi acoperiți de zăpadă în jurul pensiunii"},{"id":6,"src":"./images/pensiune-exterior-front.jpg","category":"Exterior","title":"Între pădure și cer","alt":"Pensiunea Mountain Pearl și împrejurimile"},{"id":7,"src":"./images/pensiune-terrace-view.jpg","category":"Exterior","title":"Terasă cu priveliște","alt":"Terasa cu vedere spre munți la apus"},{"id":8,"src":"./images/857926406.jpg","category":"Exterior","title":"Bine ați venit","alt":"Intrarea în pensiune cu sigla Mountain Pearl"},{"id":9,"src":"./images/857926408.jpg","category":"Restaurant","title":"Restaurantul","alt":"Intrarea în restaurant"},{"id":10,"src":"./images/450664033.jpg","category":"Pension","title":"Recepția","alt":"Recepție modernă"},{"id":11,"src":"./images/450664572.jpg","category":"Pension","title":"Holul","alt":"Hol luminos spre camere"},{"id":12,"src":"./images/857927032.jpg","category":"Rooms","title":"Cameră Dublă Deluxe","alt":"Cameră Dublă Deluxe"},{"id":13,"src":"./images/857927093.jpg","category":"Rooms","title":"Paturi twin","alt":"Cameră twin cu lenjerie albă"},{"id":14,"src":"./images/857927298.jpg","category":"Rooms","title":"Cameră triplă de lux","alt":"Cameră triplă de lux"},{"id":15,"src":"./images/857928581.jpg","category":"Rooms","title":"Cameră triplă","alt":"Cameră triplă cu ieșire la balcon"},{"id":16,"src":"./images/857927681.jpg","category":"Rooms","title":"Cameră cu balcon","alt":"Cameră cu birou și balcon"},{"id":17,"src":"./images/857927910.jpg","category":"Rooms","title":"Colț de relaxare","alt":"Cameră cu canapea și TV"},{"id":18,"src":"./images/857926673.jpg","category":"Rooms","title":"Baie modernă","alt":"Baie cu duș walk-in"},{"id":19,"src":"./images/857927022.jpg","category":"Rooms","title":"Detalii rafinate","alt":"Lavoar în baie"},{"id":20,"src":"./images/857927033.jpg","category":"Rooms","title":"Finisaje contemporane","alt":"Baie cu duș din sticlă"},{"id":21,"src":"./images/857927408.jpg","category":"Rooms","title":"Spații liniștite","alt":"Detaliu de baie cu oglindă și plante"},{"id":22,"src":"./images/857927560.jpg","category":"Rooms","title":"Atmosferă de seară","alt":"Baie în lumină de seară"},{"id":23,"src":"./images/857926699.jpg","category":"Rooms","title":"Un bun venit dulce","alt":"Bomboane de bun venit cu sigla Mountain Pearl"},{"id":24,"src":"./images/857925128.jpg","category":"Wellness","title":"Piscina sub cupola de sticlă","alt":"Piscină interioară încălzită"},{"id":25,"src":"./images/857925333.jpg","category":"Wellness","title":"Jacuzzi","alt":"Jacuzzi lângă piscină"},{"id":26,"src":"./images/857925317.jpg","category":"Wellness","title":"Sauna finlandeză","alt":"Saună din lemn cu perete de sticlă"},{"id":27,"src":"./images/857925287.jpg","category":"Wellness","title":"Sauna cu infraroșu","alt":"Cabină de saună cu infraroșu"},{"id":28,"src":"./images/857926235.jpg","category":"Restaurant","title":"Bufet de mic dejun","alt":"Bufet de mic dejun cu patiserie și suc"},{"id":29,"src":"./images/857926292.jpg","category":"Restaurant","title":"Gusturi locale","alt":"Platou cu mezeluri"},{"id":30,"src":"./images/857926295.jpg","category":"Restaurant","title":"Mic dejun cald","alt":"Omletă și cârnăciori"},{"id":31,"src":"./images/images.jpeg","category":"Surroundings","title":"Vârful Igniș","alt":"Platoul Igniș"},{"id":32,"src":"./images/biserica%20desesti.jpg","category":"Surroundings","title":"Biserica de Lemn din Desești","alt":"Biserica de lemn UNESCO din Desești"},{"id":33,"src":"./images/mocanita.jpeg","category":"Surroundings","title":"Mocănița","alt":"Mocănița pe Valea Vaserului"}],"settings":{"currency_symbol":"€","breakfast_price":15,"spa_price":35,"checkin_time":"14:00","checkout_time":"11:00","min_nights":1}};</script>
+  <script defer src="./js/site.js?v=mxlu33po"></script>
+  <link rel="stylesheet" href="./css/transition.css?v=mxlu33po">
+  <script defer src="./js/transition.js?v=mxlu33po"></script>
+  <script defer src="./vendor/alpine-focus.min.js"></script>
+  <script defer src="./vendor/alpine.min.js"></script>
+</head>
+<body class="bg-beige text-charcoal dark:bg-charcoal dark:text-beige font-sans antialiased transition-colors duration-300">
+
+<div id="cinematicIntro" aria-hidden="true">
+  <div class="intro-sky"></div>
+  <div class="intro-light"></div>
+  <div class="fog fog-back-1"></div>
+  <div class="fog fog-back-2"></div>
+  <div class="mountain-bg mountain-bg-left"></div>
+  <div class="mountain-bg mountain-bg-right"></div>
+  <div class="fog fog-middle-1"></div>
+  <div class="fog fog-middle-2"></div>
+  <div class="mountain mountain-left"><img src="./images/mountain-left.png" alt="" draggable="false"></div>
+  <div class="mountain mountain-right"><img src="./images/mountain-right.png" alt="" draggable="false"></div>
+  <div class="fog fog-front-1"></div>
+  <div class="fog fog-front-2"></div>
+  <div class="fog fog-front-3"></div>
+  <div class="center-glow"></div>
+  <div class="intro-vignette"></div>
+</div>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:bg-gold focus:text-forest focus:px-4 focus:py-2 focus:rounded">Sari la conținut</a>
+
+<!-- Page loader: a soft pearl that fades away once the hero is ready -->
+<div id="mp-loader" aria-hidden="true"><div class="mp-loader__pearl"></div><span class="mp-loader__word font-serif">Mountain Pearl</span></div>
+
+<div id="custom-cursor" class="hidden md:block fixed top-0 left-0 w-8 h-8 rounded-full border border-gold pointer-events-none z-[100]" aria-hidden="true"></div>
+<svg class="svg-noise fixed inset-0 w-full h-full opacity-[0.025] pointer-events-none z-[99]" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/></filter>
+  <rect width="100%" height="100%" filter="url(#noise)"/>
+</svg>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+
+
+<!-- ===================== HEADER ===================== -->
+<header class="fixed left-0 w-full z-50 transition-all duration-500" :style="'top:' + headerTop + 'px'"
+        :class="[scrolled ? 'glass-nav text-white shadow-lg py-3' : 'bg-transparent text-white py-5', navHidden ? '-translate-y-[150%]' : 'translate-y-0']">
+  <div class="max-w-7xl mx-auto px-5 sm:px-6 flex items-center justify-between gap-4">
+    <a href="#hero" class="flex items-center gap-2.5 group" aria-label="Mountain Pearl">
+      <span class="mp-logo-pearl" aria-hidden="true"></span>
+      <span class="font-serif text-xl sm:text-2xl font-bold tracking-wide whitespace-nowrap text-gold transition-transform duration-300 group-hover:scale-[1.03]">Mountain Pearl</span>
+    </a>
+
+    <nav class="hidden xl:flex items-center gap-6 2xl:gap-8 text-[12px] uppercase tracking-[0.16em] font-medium whitespace-nowrap" aria-label="Main">
+      <a href="#about" class="nav-link hover-underline-gold hover:text-gold transition-colors">Despre noi</a>
+      <a href="#rooms" class="nav-link hover-underline-gold hover:text-gold transition-colors">Camere</a>
+      <a href="#spa" class="nav-link hover-underline-gold hover:text-gold transition-colors">Wellness Spa</a>
+      <a href="#dining" class="nav-link hover-underline-gold hover:text-gold transition-colors">Restaurant</a>
+      <a href="#gallery" class="nav-link hover-underline-gold hover:text-gold transition-colors">Galerie</a>
+      <a href="#attractions" class="nav-link hover-underline-gold hover:text-gold transition-colors">Atracții</a>
+      <a href="#contact" class="nav-link hover-underline-gold hover:text-gold transition-colors">Contact</a>
+    </nav>
+
+    <div class="flex items-center gap-2.5 sm:gap-3">
+      <div class="lang-switch hidden sm:flex" role="group" aria-label="Limba">
+        <a href="./" hreflang="ro" lang="ro" class="is-active" >RO</a>
+        <a href="./en/" hreflang="en" lang="en" class="" >EN</a>
+      </div>
+      <button type="button" @click="darkMode = !darkMode" :aria-pressed="darkMode.toString()" aria-label="Schimbă tema" class="icon-btn group">
+        <i data-lucide="sun" class="h-[18px] w-[18px] block dark:hidden transition-transform duration-500 group-hover:rotate-90" aria-hidden="true"></i>
+        <i data-lucide="moon-star" class="h-[18px] w-[18px] hidden dark:block text-gold transition-transform duration-500 group-hover:-rotate-12" aria-hidden="true"></i>
+      </button>
+      <a href="#booking" class="hidden sm:inline-flex btn-gold px-5 py-2.5 text-[13px]">Rezervă</a>
+      <button id="mobile-menu-btn" type="button" class="xl:hidden icon-btn" @click="mobileMenuOpen = true"
+              :aria-expanded="mobileMenuOpen.toString()" aria-controls="mobile-menu" aria-label="Deschide meniul">
+        <i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu (sibling of header — see note in the original about transformed ancestors) -->
+<div x-show="mobileMenuOpen" x-cloak x-transition.opacity class="fixed inset-0 bg-charcoal/60 backdrop-blur-sm z-[60]" @click="mobileMenuOpen = false" aria-hidden="true"></div>
+<div id="mobile-menu" x-show="mobileMenuOpen" x-cloak x-trap.noscroll="mobileMenuOpen"
+     x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 translate-x-8" x-transition:enter-end="opacity-100 translate-x-0"
+     x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0 translate-x-8"
+     class="fixed top-0 right-0 bottom-0 w-[86%] max-w-sm z-[61] bg-forest text-white shadow-2xl flex flex-col p-7 pt-6 overflow-y-auto"
+     role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="flex items-center justify-between mb-10">
+    <span class="font-serif text-2xl text-gold font-bold">Mountain Pearl</span>
+    <button x-ref="mobileCloseBtn" @click="mobileMenuOpen = false" class="icon-btn" aria-label="Închide meniul">
+      <i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i>
+    </button>
+  </div>
+  <nav class="flex flex-col font-serif text-2xl" aria-label="Mobile">
+    <a href="#about" @click="mobileMenuOpen = false" class="mobile-link">Despre noi</a>
+    <a href="#rooms" @click="mobileMenuOpen = false" class="mobile-link">Camere</a>
+    <a href="#spa" @click="mobileMenuOpen = false" class="mobile-link">Wellness Spa</a>
+    <a href="#dining" @click="mobileMenuOpen = false" class="mobile-link">Restaurant</a>
+    <a href="#gallery" @click="mobileMenuOpen = false" class="mobile-link">Galerie</a>
+    <a href="#attractions" @click="mobileMenuOpen = false" class="mobile-link">Atracții</a>
+    <a href="#contact" @click="mobileMenuOpen = false" class="mobile-link">Contact</a>
+  </nav>
+  <a href="#booking" @click="mobileMenuOpen = false" class="btn-gold mt-8 py-4 text-sm justify-center">Rezervă acum</a>
+  <div class="mt-auto pt-10 flex items-center justify-between text-sm text-beige/70">
+    <div class="lang-switch" role="group" aria-label="Limba">
+      <a href="./" hreflang="ro" lang="ro" class="is-active">RO</a>
+      <a href="./en/" hreflang="en" lang="en" class="">EN</a>
+    </div>
+    <a href="tel:+40739866600" class="hover:text-gold">+40 739 866 600</a>
+  </div>
+</div>
+
+<main id="main">
+<!-- ===================== HERO ===================== -->
+<section id="hero" class="isolate bg-forest relative min-h-[100svh] flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0 scale-110 bg-cover bg-center -z-10" id="hero-bg"
+       style="background-image: linear-gradient(180deg, rgba(20,36,28,.55) 0%, rgba(35,64,50,.35) 40%, rgba(26,26,26,.75) 100%), url('./images/pensiune-terrace-view.jpg');"></div>
+  <div class="absolute inset-0 pointer-events-none -z-10 bg-[radial-gradient(circle_at_70%_20%,rgba(253,224,71,0.14),transparent_60%)] sun-ray" aria-hidden="true"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent pointer-events-none -z-10 mist-layer scale-125" aria-hidden="true"></div>
+  <canvas id="hero-canvas" class="absolute inset-0 pointer-events-none -z-10" aria-hidden="true"></canvas>
+
+  <div class="relative max-w-5xl mx-auto text-center px-6 pt-28 pb-44 sm:pb-40 z-10">
+    <div class="hero-reveal inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20 mb-7 text-[11px] sm:text-xs tracking-[0.2em] uppercase">
+      <span class="text-gold" aria-hidden="true">★★★★★</span><span class="text-white/90">Evaluare 4.9+ · Peste 480 de recenzii</span>
+    </div>
+    <h1 class="mb-6">
+      <span class="hero-reveal block font-hand text-gold text-4xl sm:text-6xl mb-1 sm:-mb-2">Evadează la</span>
+      <span class="hero-reveal block font-serif text-[3.4rem] leading-[1] sm:text-8xl lg:text-[8.5rem] text-white font-semibold tracking-tight">Mountain Pearl</span>
+    </h1>
+    <p class="hero-reveal text-base sm:text-xl text-beige/90 max-w-2xl mx-auto mb-10 leading-relaxed font-light">Descoperiți confortul rafinat, vederile montane spectaculoase și ospitalitatea autentică din inima stațiunii Izvoare, Maramureș.</p>
+    <div class="hero-reveal flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#booking" class="btn-gold w-full sm:w-auto px-8 py-4 group">
+        <span>Planifică sejurul</span><i data-lucide="arrow-right" class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5" aria-hidden="true"></i>
+      </a>
+      <a href="#rooms" class="btn-ghost w-full sm:w-auto px-8 py-4">Explorează camerele</a>
+    </div>
+  </div>
+
+  <!-- Quick availability bar -->
+  <div class="absolute bottom-6 sm:bottom-10 left-1/2 -translate-x-1/2 w-[calc(100%-2.5rem)] max-w-3xl z-20">
+  <form x-data="quickBar()" @submit.prevent="go()" class="hero-reveal
+        bg-white/10 dark:bg-black/20 backdrop-blur-xl border border-white/20 rounded-2xl p-2 sm:p-2.5 grid grid-cols-[1fr_auto] sm:grid-cols-[1.6fr_0.8fr_auto] gap-2 text-white shadow-2xl">
+    <label class="qb-field">
+      <span class="qb-label">Check-in — Check-out</span>
+      <input x-ref="range" type="text" readonly placeholder="Alege datele" class="qb-input cursor-pointer" aria-label="Check-in — Check-out">
+    </label>
+    <div class="qb-field hidden sm:flex">
+      <span class="qb-label">Oaspeți</span>
+      <div class="flex items-center justify-between">
+        <button type="button" class="qb-step" @click="guests = Math.max(1, guests - 1)" aria-label="Mai puțini oaspeți">−</button>
+        <span class="tabular-nums font-semibold" x-text="guests">2</span>
+        <button type="button" class="qb-step" @click="guests = Math.min(maxGuests, guests + 1)" aria-label="Mai mulți oaspeți">+</button>
+      </div>
+    </div>
+    <button type="submit" class="btn-gold px-4 sm:px-6 rounded-xl text-[12px]" aria-label="Verifică disponibilitatea">
+      <i data-lucide="search" class="h-4 w-4 sm:hidden" aria-hidden="true"></i><span class="hidden sm:inline">Verifică disponibilitatea</span>
+    </button>
+  </form>
+  </div>
+</section>
+
+
+<!-- Amenity ribbon -->
+<section aria-label="Amenities" class="relative bg-forest text-beige overflow-hidden">
+  <div class="marquee py-5" aria-hidden="false">
+    <ul class="marquee__track text-[13px] uppercase tracking-[0.22em]">
+      <li><i data-lucide="waves" aria-hidden="true"></i>Piscină interioară încălzită<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li><i data-lucide="droplets" aria-hidden="true"></i>Jacuzzi &amp; saună<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li><i data-lucide="utensils" aria-hidden="true"></i>Restaurant tradițional<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li><i data-lucide="mountain-snow" aria-hidden="true"></i>Terasă panoramică<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li><i data-lucide="wifi" aria-hidden="true"></i>Wi-Fi de mare viteză<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li><i data-lucide="footprints" aria-hidden="true"></i>Trasee montane de la poartă<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li aria-hidden="true"><i data-lucide="waves" aria-hidden="true"></i>Piscină interioară încălzită<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li aria-hidden="true"><i data-lucide="droplets" aria-hidden="true"></i>Jacuzzi &amp; saună<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li aria-hidden="true"><i data-lucide="utensils" aria-hidden="true"></i>Restaurant tradițional<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li aria-hidden="true"><i data-lucide="mountain-snow" aria-hidden="true"></i>Terasă panoramică<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li aria-hidden="true"><i data-lucide="wifi" aria-hidden="true"></i>Wi-Fi de mare viteză<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li><li aria-hidden="true"><i data-lucide="footprints" aria-hidden="true"></i>Trasee montane de la poartă<span class="text-gold/60 ml-12" aria-hidden="true">✦</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="py-24 sm:py-32 max-w-7xl mx-auto px-6 relative z-10">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+    <div class="lg:col-span-6 relative mx-auto w-full max-w-md lg:max-w-none pb-10">
+      <div class="relative z-10 w-4/5 overflow-hidden rounded-2xl shadow-2xl border-4 border-white dark:border-neutral-800">
+        <img src="./images/857924278.jpg" alt="Unde tihna întâlnește" loading="lazy" decoding="async" class="scroll-zoom w-full h-[340px] sm:h-[440px] object-cover">
+      </div>
+      <div class="absolute right-0 bottom-0 z-20 w-3/5 overflow-hidden rounded-2xl shadow-2xl border-4 border-white dark:border-neutral-800 parallax-slow">
+        <img src="./images/857926406.jpg" alt="măreția munților" loading="lazy" decoding="async" class="scroll-zoom w-full h-56 sm:h-72 object-cover">
+      </div>
+      <div class="absolute -top-6 -left-4 sm:-left-8 font-hand text-gold/70 text-6xl sm:text-7xl select-none -rotate-6 z-30" aria-hidden="true">Desești</div>
+    </div>
+
+    <div class="lg:col-span-6 space-y-6 scroll-reveal text-center lg:text-left lg:pl-4">
+      <span class="eyebrow">Ospitalitate Caldă</span>
+      <h2 class="font-serif leading-tight text-forest dark:text-white">
+        <span class="block text-3xl sm:text-4xl font-semibold">Unde tihna întâlnește</span>
+        <span class="block text-3xl sm:text-5xl font-semibold italic text-gold">măreția munților</span>
+      </h2>
+      <p class="text-lg leading-relaxed text-charcoal/80 dark:text-beige/80 font-light">Pensiunea Mountain Pearl este amplasată în zona turistică Izvoare din comuna Desești. Proprietatea noastră îmbină perfect elementele moderne cu ospitalitatea caldă maramureșeană pentru a vă oferi o experiență montană cu totul deosebită.</p>
+      <p class="text-base leading-relaxed text-charcoal/70 dark:text-beige/70 font-light">Respirați aerul cu miros de brad, relaxați-vă la piscina interioară încălzită și încheiați ziua pe terasa panoramică, în lumina apusului peste dealuri. Totul aici e gândit în jurul unei singure idei: timp liniștit, petrecut frumos.</p>
+      <dl class="grid grid-cols-3 gap-4 pt-6 border-t border-forest/10 dark:border-white/10">
+        <div><dt class="sr-only">tipuri de camere</dt><dd class="font-serif text-4xl text-forest dark:text-gold" data-count="6">6</dd><p class="text-xs uppercase tracking-wider text-charcoal/60 dark:text-beige/60 mt-1">tipuri de camere</p></div>
+        <div><dt class="sr-only">zone wellness</dt><dd class="font-serif text-4xl text-forest dark:text-gold">3</dd><p class="text-xs uppercase tracking-wider text-charcoal/60 dark:text-beige/60 mt-1">zone wellness</p></div>
+        <div><dt class="sr-only">monument UNESCO aproape</dt><dd class="font-serif text-4xl text-forest dark:text-gold">1</dd><p class="text-xs uppercase tracking-wider text-charcoal/60 dark:text-beige/60 mt-1">monument UNESCO aproape</p></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ROOMS ===================== -->
+<section id="rooms" class="py-24 sm:py-32 bg-white dark:bg-[#1A1A1A] transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-16 sm:mb-20 scroll-reveal">
+      <span class="eyebrow">Opțiuni de Cazare</span>
+      <h2 class="section-title split-text mt-3">Camere Elegante și Confortabile</h2>
+      <p class="text-charcoal/60 dark:text-beige/60 mt-5 leading-relaxed">Fiecare cameră este dotată cu baie proprie modernă, încălzire centrală, televizor cu ecran plat, internet de mare viteză și vederi deosebite spre natură.</p>
+    </div>
+    <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-7 lg:gap-8">
+      
+      <article class="room-card group">
+        <div class="room-card__media">
+          <img src="./images/857927032.jpg" alt="Cameră Dublă Deluxe" loading="lazy" decoding="async">
+          <span class="room-card__badge">Cea mai iubită</span>
+          <div class="room-card__price"><small>de la</small><strong>€90</strong><small>/ noapte</small></div>
+        </div>
+        <div class="p-7 flex flex-col flex-1">
+          <p class="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-charcoal/55 dark:text-beige/55">
+            <i data-lucide="users" class="h-3.5 w-3.5 text-gold" aria-hidden="true"></i>Până la 2 pers.</p>
+          <h3 class="font-serif text-2xl font-semibold text-forest dark:text-white mt-2 leading-snug">Cameră Dublă Deluxe</h3>
+          <p class="text-[14.5px] text-charcoal/65 dark:text-beige/65 mt-3 leading-relaxed font-light">Camera preferată a oaspeților: pat dublu generos, tonuri naturale și o atmosferă liniștită, plină de lumină — refugiul perfect după o zi la munte.</p>
+          <ul class="flex flex-wrap gap-2 mt-5" aria-label="Amenities"><li class="room-chip">Pat dublu</li><li class="room-chip">Baie proprie</li><li class="room-chip">Wi-Fi gratuit</li><li class="room-chip">TV cu ecran plat</li></ul>
+          <div class="mt-auto pt-7">
+            <a href="#booking" class="room-cta" data-book-room="deluxe-double">Rezervă camera
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="room-card group">
+        <div class="room-card__media">
+          <img src="./images/857927093.jpg" alt="Cameră Deluxe dublă sau twin" loading="lazy" decoding="async">
+          <span class="room-card__badge">Twin</span>
+          <div class="room-card__price"><small>de la</small><strong>€90</strong><small>/ noapte</small></div>
+        </div>
+        <div class="p-7 flex flex-col flex-1">
+          <p class="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-charcoal/55 dark:text-beige/55">
+            <i data-lucide="users" class="h-3.5 w-3.5 text-gold" aria-hidden="true"></i>Până la 2 pers.</p>
+          <h3 class="font-serif text-2xl font-semibold text-forest dark:text-white mt-2 leading-snug">Cameră Deluxe dublă sau twin</h3>
+          <p class="text-[14.5px] text-charcoal/65 dark:text-beige/65 mt-3 leading-relaxed font-light">Flexibilă și elegantă, cu un pat dublu sau două paturi single — ideală pentru cupluri, prieteni sau colegi care călătoresc împreună.</p>
+          <ul class="flex flex-wrap gap-2 mt-5" aria-label="Amenities"><li class="room-chip">Pat dublu sau twin</li><li class="room-chip">Baie proprie</li><li class="room-chip">Wi-Fi gratuit</li><li class="room-chip">TV cu ecran plat</li></ul>
+          <div class="mt-auto pt-7">
+            <a href="#booking" class="room-cta" data-book-room="deluxe-double-twin">Rezervă camera
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="room-card group">
+        <div class="room-card__media">
+          <img src="./images/857927298.jpg" alt="Cameră triplă de lux" loading="lazy" decoding="async">
+          <span class="room-card__badge">Familie</span>
+          <div class="room-card__price"><small>de la</small><strong>€110</strong><small>/ noapte</small></div>
+        </div>
+        <div class="p-7 flex flex-col flex-1">
+          <p class="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-charcoal/55 dark:text-beige/55">
+            <i data-lucide="users" class="h-3.5 w-3.5 text-gold" aria-hidden="true"></i>Până la 3 pers.</p>
+          <h3 class="font-serif text-2xl font-semibold text-forest dark:text-white mt-2 leading-snug">Cameră triplă de lux</h3>
+          <p class="text-[14.5px] text-charcoal/65 dark:text-beige/65 mt-3 leading-relaxed font-light">Spațioasă și primitoare, cu loc pentru trei persoane — o bază confortabilă pentru familiile care descoperă Maramureșul.</p>
+          <ul class="flex flex-wrap gap-2 mt-5" aria-label="Amenities"><li class="room-chip">3 persoane</li><li class="room-chip">Baie proprie</li><li class="room-chip">Wi-Fi gratuit</li><li class="room-chip">TV cu ecran plat</li></ul>
+          <div class="mt-auto pt-7">
+            <a href="#booking" class="room-cta" data-book-room="deluxe-triple">Rezervă camera
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="room-card group">
+        <div class="room-card__media">
+          <img src="./images/857926670.jpg" alt="Cameră King cu balcon" loading="lazy" decoding="async">
+          <span class="room-card__badge">Vedere la munte</span>
+          <div class="room-card__price"><small>de la</small><strong>€120</strong><small>/ noapte</small></div>
+        </div>
+        <div class="p-7 flex flex-col flex-1">
+          <p class="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-charcoal/55 dark:text-beige/55">
+            <i data-lucide="users" class="h-3.5 w-3.5 text-gold" aria-hidden="true"></i>Până la 2 pers.</p>
+          <h3 class="font-serif text-2xl font-semibold text-forest dark:text-white mt-2 leading-snug">Cameră King cu balcon</h3>
+          <p class="text-[14.5px] text-charcoal/65 dark:text-beige/65 mt-3 leading-relaxed font-light">Pat king-size și balcon privat cu priveliște spre munți — cafeaua de dimineață în aer curat face parte din experiență.</p>
+          <ul class="flex flex-wrap gap-2 mt-5" aria-label="Amenities"><li class="room-chip">Pat king-size</li><li class="room-chip">Balcon privat</li><li class="room-chip">Vedere la munte</li><li class="room-chip">Wi-Fi gratuit</li></ul>
+          <div class="mt-auto pt-7">
+            <a href="#booking" class="room-cta" data-book-room="king-balcony">Rezervă camera
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="room-card group">
+        <div class="room-card__media">
+          <img src="./images/857928581.jpg" alt="Cameră triplă cu balcon" loading="lazy" decoding="async">
+          <span class="room-card__badge">Alegerea familiilor</span>
+          <div class="room-card__price"><small>de la</small><strong>€125</strong><small>/ noapte</small></div>
+        </div>
+        <div class="p-7 flex flex-col flex-1">
+          <p class="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-charcoal/55 dark:text-beige/55">
+            <i data-lucide="users" class="h-3.5 w-3.5 text-gold" aria-hidden="true"></i>Până la 3 pers.</p>
+          <h3 class="font-serif text-2xl font-semibold text-forest dark:text-white mt-2 leading-snug">Cameră triplă cu balcon</h3>
+          <p class="text-[14.5px] text-charcoal/65 dark:text-beige/65 mt-3 leading-relaxed font-light">Loc pentru trei persoane și balcon privat cu vedere spre verdeață — spațiu din belșug pentru relaxare.</p>
+          <ul class="flex flex-wrap gap-2 mt-5" aria-label="Amenities"><li class="room-chip">3 persoane</li><li class="room-chip">Balcon privat</li><li class="room-chip">Baie proprie</li><li class="room-chip">Wi-Fi gratuit</li></ul>
+          <div class="mt-auto pt-7">
+            <a href="#booking" class="room-cta" data-book-room="triple-balcony">Rezervă camera
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="room-card group">
+        <div class="room-card__media">
+          <img src="./images/857927681.jpg" alt="Cameră dublă sau twin Deluxe cu balcon" loading="lazy" decoding="async">
+          <span class="room-card__badge">Balcon</span>
+          <div class="room-card__price"><small>de la</small><strong>€115</strong><small>/ noapte</small></div>
+        </div>
+        <div class="p-7 flex flex-col flex-1">
+          <p class="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-charcoal/55 dark:text-beige/55">
+            <i data-lucide="users" class="h-3.5 w-3.5 text-gold" aria-hidden="true"></i>Până la 2 pers.</p>
+          <h3 class="font-serif text-2xl font-semibold text-forest dark:text-white mt-2 leading-snug">Cameră dublă sau twin Deluxe cu balcon</h3>
+          <p class="text-[14.5px] text-charcoal/65 dark:text-beige/65 mt-3 leading-relaxed font-light">Alegeți varianta cu pat dublu sau twin și bucurați-vă de propriul balcon — luminoasă, aerisită și minunat de liniștită.</p>
+          <ul class="flex flex-wrap gap-2 mt-5" aria-label="Amenities"><li class="room-chip">Pat dublu sau twin</li><li class="room-chip">Balcon privat</li><li class="room-chip">Baie proprie</li><li class="room-chip">Wi-Fi gratuit</li></ul>
+          <div class="mt-auto pt-7">
+            <a href="#booking" class="room-cta" data-book-room="deluxe-twin-balcony">Rezervă camera
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SPA ===================== -->
+<section id="spa" class="relative py-24 sm:py-32 lg:py-40 bg-gradient-to-b from-white via-beige/40 to-beige dark:from-charcoal dark:via-charcoal dark:to-[#161616] overflow-hidden">
+  <canvas id="spa-canvas" class="absolute inset-0 pointer-events-none z-10" aria-hidden="true"></canvas>
+  <div class="max-w-7xl mx-auto px-6 relative z-20">
+    <div class="max-w-3xl mx-auto text-center mb-16 sm:mb-20 scroll-reveal">
+      <span class="eyebrow">Wellness &amp; Spa</span>
+      <h2 class="section-title split-text mt-3">Oaza Noastră de Relaxare</h2>
+      <p class="mt-7 text-lg lg:text-xl leading-8 sm:leading-9 text-charcoal/75 dark:text-beige/80 font-light">Relaxați-vă într-o atmosferă elegantă, unde piscina interioară încălzită, jacuzzi-ul și sauna creează cadrul perfect pentru momente de liniște și răsfăț.</p>
+    </div>
+    <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+      <div class="lg:col-span-8 scroll-reveal">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl group h-full">
+          <img src="./images/857925128.jpg" alt="Piscină" loading="lazy" decoding="async" class="scroll-zoom w-full h-[340px] sm:h-[600px] object-cover transition-transform duration-1000 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
+          <span class="absolute bottom-6 left-6 font-serif text-2xl sm:text-3xl text-white">Piscină</span>
+        </div>
+      </div>
+      <div class="lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-6">
+        <div class="relative rounded-3xl overflow-hidden shadow-xl group scroll-reveal">
+          <img src="./images/857925333.jpg" alt="Jacuzzi" loading="lazy" decoding="async" class="scroll-zoom h-[200px] sm:h-[287px] w-full object-cover transition-transform duration-1000 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+          <span class="absolute bottom-4 left-5 font-serif text-xl text-white">Jacuzzi</span>
+        </div>
+        <div class="relative rounded-3xl overflow-hidden shadow-xl group scroll-reveal">
+          <img src="./images/857925317.jpg" alt="Saună" loading="lazy" decoding="async" class="scroll-zoom h-[200px] sm:h-[287px] w-full object-cover transition-transform duration-1000 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+          <span class="absolute bottom-4 left-5 font-serif text-xl text-white">Saună</span>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 sm:mt-20">
+      <article class="feature-card group scroll-reveal">
+        <i data-lucide="waves" class="feature-icon" aria-hidden="true"></i>
+        <h3 class="feature-title">Piscină</h3><p class="feature-text">Piscină interioară încălzită, ideală pentru relaxare în orice anotimp.</p><span class="feature-line"></span>
+      </article>
+      <article class="feature-card group scroll-reveal">
+        <i data-lucide="droplets" class="feature-icon" aria-hidden="true"></i>
+        <h3 class="feature-title">Jacuzzi</h3><p class="feature-text">Bucură-te de hidromasaj și momente de răsfăț într-o atmosferă intimă.</p><span class="feature-line"></span>
+      </article>
+      <article class="feature-card group scroll-reveal">
+        <i data-lucide="flame-kindling" class="feature-icon" aria-hidden="true"></i>
+        <h3 class="feature-title">Saună</h3><p class="feature-text">Un spațiu dedicat revitalizării și relaxării complete după o zi petrecută în natură.</p><span class="feature-line"></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DINING ===================== -->
+<section id="dining" class="py-24 sm:py-32 bg-beige dark:bg-[#161616]">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="scroll-reveal">
+      <div class="group relative overflow-hidden rounded-[32px] shadow-[0_35px_80px_rgba(0,0,0,.18)]">
+        <img src="./images/857926376.jpg" alt="O experiență culinară autentică" loading="lazy" decoding="async" class="scroll-zoom w-full h-[420px] sm:h-[620px] object-cover transition-transform duration-[1800ms] group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent"></div>
+        <div class="absolute bottom-8 left-7 right-7 sm:bottom-12 sm:left-12 text-white max-w-xl">
+          <span class="eyebrow !text-gold">Restaurant</span>
+          <h2 class="font-serif text-3xl sm:text-5xl mt-3 leading-tight">O experiență culinară autentică</h2>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mt-5">
+      <figure class="dining-thumb group scroll-reveal"><img src="./images/857926292.jpg" alt="Preparate" loading="lazy" decoding="async"><figcaption>Preparate</figcaption></figure>
+      <figure class="dining-thumb group scroll-reveal"><img src="./images/857926408.jpg" alt="Restaurantul" loading="lazy" decoding="async"><figcaption>Restaurantul</figcaption></figure>
+      <figure class="dining-thumb group scroll-reveal"><img src="./images/857926235.jpg" alt="Mic dejun" loading="lazy" decoding="async"><figcaption>Mic dejun</figcaption></figure>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16">
+      <article class="feature-card feature-card--light group scroll-reveal">
+        <i data-lucide="chef-hat" class="feature-icon" aria-hidden="true"></i>
+        <h3 class="feature-title">Bucătărie locală</h3><p class="feature-text">Preparate inspirate din gastronomia tradițională a Maramureșului, realizate din ingrediente proaspete și rețete autentice.</p><span class="feature-line"></span>
+      </article>
+      <article class="feature-card feature-card--light group scroll-reveal">
+        <i data-lucide="wine" class="feature-icon" aria-hidden="true"></i>
+        <h3 class="feature-title">Ambianță elegantă</h3><p class="feature-text">Design contemporan cu influențe tradiționale și o atmosferă caldă pentru cine memorabile alături de cei dragi.</p><span class="feature-line"></span>
+      </article>
+      <article class="feature-card feature-card--light group scroll-reveal">
+        <i data-lucide="utensils-crossed" class="feature-icon" aria-hidden="true"></i>
+        <h3 class="feature-title">Ingrediente premium</h3><p class="feature-text">Gust autentic, ingrediente atent selecționate și preparate servite cu grijă pentru fiecare oaspete.</p><span class="feature-line"></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section id="gallery" x-data="galleryApp()" @keydown.escape.window="closeAll()"
+         @keydown.arrow-right.window="lightboxOpen && next()" @keydown.arrow-left.window="lightboxOpen && prev()"
+         class="relative py-24 sm:py-32 lg:py-40 bg-white dark:bg-[#1A1A1A] overflow-hidden transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-14 lg:mb-20 scroll-reveal">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Galerie</span>
+        <h2 class="section-title split-text mt-3 !text-left">Momente Mountain Pearl</h2>
+        <p class="mt-5 text-lg leading-8 text-charcoal/70 dark:text-beige/70 font-light">O selecție de imagini — camerele, spa-ul și priveliștile care definesc atmosfera pensiunii noastre din Desești.</p>
+      </div>
+      <button type="button" @click="openGrid()" class="btn-outline self-start lg:self-auto group">
+        Vezi toate fotografiile <span class="opacity-60" x-text="'(' + images.length + ')'"></span>
+        <i data-lucide="arrow-right" class="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1.5" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- Editorial mosaic (tablet & desktop) -->
+    <div class="hidden sm:grid grid-cols-12 auto-rows-[220px] lg:auto-rows-[260px] gap-5 lg:gap-6">
+      <template x-for="(img, i) in images.slice(0, 5)" :key="img.src">
+        <button type="button" @click="open(i)" :class="mosaicClass(i)"
+                class="group relative overflow-hidden rounded-[26px] text-left shadow-[0_20px_50px_rgba(26,26,26,.10)] hover:shadow-[0_30px_70px_rgba(26,26,26,.22)] transition-shadow duration-700"
+                :aria-label="MP.t.open_image + ': ' + img.title">
+          <img :src="img.src" :alt="img.alt" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1600ms] ease-out group-hover:scale-[1.05]">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest/75 via-forest/5 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-700"></div>
+          <div class="absolute bottom-0 left-0 p-6 lg:p-8">
+            <span class="uppercase tracking-[0.3em] text-[10px] text-gold font-semibold" x-text="catLabel(img.category)"></span>
+            <h3 class="font-serif text-2xl lg:text-3xl text-white mt-1.5" x-text="img.title"></h3>
+          </div>
+        </button>
+      </template>
+    </div>
+
+    <!-- Mobile swipe row -->
+    <div class="sm:hidden -mx-6 px-6 flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 no-scrollbar" aria-label="Gallery">
+      <template x-for="(img, i) in images.slice(0, 8)" :key="img.src">
+        <button type="button" @click="open(i)" class="relative shrink-0 w-[82%] snap-center overflow-hidden rounded-3xl text-left shadow-lg" :aria-label="MP.t.open_image + ': ' + img.title">
+          <img :src="img.src" :alt="img.alt" loading="lazy" decoding="async" class="w-full h-[380px] object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest/75 via-transparent to-transparent"></div>
+          <div class="absolute bottom-0 left-0 p-6">
+            <span class="uppercase tracking-[0.3em] text-[10px] text-gold font-semibold" x-text="catLabel(img.category)"></span>
+            <h3 class="font-serif text-xl text-white mt-1" x-text="img.title"></h3>
+          </div>
+        </button>
+      </template>
+    </div>
+  </div>
+
+  <!-- Full collection grid -->
+  <div x-show="gridOpen" x-cloak x-transition.opacity class="fixed inset-0 z-[70] bg-beige dark:bg-charcoal overflow-y-auto" role="dialog" aria-modal="true" aria-label="Momente Mountain Pearl" x-trap.noscroll="gridOpen && !lightboxOpen">
+    <div class="sticky top-0 z-10 bg-beige/90 dark:bg-charcoal/90 backdrop-blur-md border-b border-forest/10 dark:border-white/10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 py-4 flex items-center gap-4">
+        <h2 class="font-serif text-xl sm:text-2xl text-forest dark:text-white shrink-0">Momente Mountain Pearl</h2>
+        <div class="flex gap-2 overflow-x-auto no-scrollbar flex-1">
+          <template x-for="cat in categories" :key="cat">
+            <button type="button" @click="filter = cat" class="chip" :class="filter === cat && 'chip--active'" x-text="cat === 'all' ? MP.t.all : catLabel(cat)"></button>
+          </template>
+        </div>
+        <button type="button" @click="gridOpen = false" class="icon-btn icon-btn--dark shrink-0" aria-label="Închide"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 py-8 columns-2 md:columns-3 lg:columns-4 gap-4">
+      <template x-for="img in filtered" :key="img.src">
+        <button type="button" @click="open(images.indexOf(img))" class="group block w-full mb-4 break-inside-avoid overflow-hidden rounded-2xl relative" :aria-label="MP.t.open_image + ': ' + img.title">
+          <img :src="img.src" :alt="img.alt" loading="lazy" decoding="async" class="w-full h-auto transition-transform duration-700 group-hover:scale-105">
+          <span class="absolute inset-x-0 bottom-0 p-3 text-left text-white text-sm font-medium bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" x-text="img.title"></span>
+        </button>
+      </template>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div x-show="lightboxOpen" x-cloak x-transition.opacity class="fixed inset-0 text-white bg-[#0d0f0e]/95 backdrop-blur-md z-[80] flex items-center justify-center p-4"
+       @click.self="lightboxOpen = false" @touchstart.passive="touchStart($event)" @touchend.passive="touchEnd($event)"
+       role="dialog" aria-modal="true" aria-label="Momente Mountain Pearl" x-trap="lightboxOpen">
+    <button @click="lightboxOpen = false" class="absolute top-5 right-5 icon-btn z-10" aria-label="Închide"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+    <button @click="prev()" class="hidden sm:flex absolute left-6 top-1/2 -translate-y-1/2 icon-btn w-12 h-12" aria-label="Imaginea anterioară"><i data-lucide="chevron-left" class="h-6 w-6" aria-hidden="true"></i></button>
+    <figure class="max-w-6xl w-full" x-show="images.length">
+      <img :src="images[index]?.src" :alt="images[index]?.alt" :key="index" class="lb-img w-full max-h-[76vh] object-contain rounded-xl shadow-2xl select-none">
+      <figcaption class="mt-5 flex items-end justify-between gap-4 px-1">
+        <div>
+          <span class="uppercase tracking-[0.3em] text-[10px] text-gold font-semibold" x-text="catLabel(images[index]?.category)"></span>
+          <p class="font-serif text-xl sm:text-2xl text-white mt-1" x-text="images[index]?.title"></p>
+        </div>
+        <p class="text-white/60 text-sm tabular-nums shrink-0"><span x-text="index + 1"></span> / <span x-text="images.length"></span></p>
+      </figcaption>
+    </figure>
+    <button @click="next()" class="hidden sm:flex absolute right-6 top-1/2 -translate-y-1/2 icon-btn w-12 h-12" aria-label="Imaginea următoare"><i data-lucide="chevron-right" class="h-6 w-6" aria-hidden="true"></i></button>
+  </div>
+</section>
+
+<!-- ===================== ATTRACTIONS ===================== -->
+<section id="attractions" class="py-24 sm:py-32 bg-beige dark:bg-[#161616] transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-16 scroll-reveal">
+      <span class="eyebrow">Descoperă Maramureșul</span>
+      <h2 class="section-title split-text mt-3">Aventuri la un pas de pensiune</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+      <article class="attraction group scroll-reveal">
+        <div class="attraction__img"><img src="./images/images.jpeg" alt="Vârful Igniș" loading="lazy" decoding="async"></div>
+        <div class="p-7"><span class="attraction__num">01</span><h3 class="attraction__title">Vârful Igniș</h3><p class="attraction__text">Bucurați-vă de o drumeție deosebită ce pornește chiar de la Pensiunea Mountain Pearl și urcă până pe platoul înalt al Vârfului Igniș pentru o panoramă de neuitat.</p></div>
+      </article>
+      <article class="attraction group scroll-reveal">
+        <div class="attraction__img"><img src="./images/biserica%20desesti.jpg" alt="Biserica de Lemn din Desești" loading="lazy" decoding="async"></div>
+        <div class="p-7"><span class="attraction__num">02</span><h3 class="attraction__title">Biserica de Lemn din Desești</h3><p class="attraction__text">Vizitați monumentul istoric inclus în patrimoniul UNESCO din Desești, recunoscut pentru arhitectura sa tradițională din lemn și picturile sale interioare.</p></div>
+      </article>
+      <article class="attraction group scroll-reveal">
+        <div class="attraction__img"><img src="./images/mocanita.jpeg" alt="Mocănița de pe Valea Vaserului" loading="lazy" decoding="async"></div>
+        <div class="p-7"><span class="attraction__num">03</span><h3 class="attraction__title">Mocănița de pe Valea Vaserului</h3><p class="attraction__text">Planificați o excursie de o zi pentru a trăi experiența faimosului tren cu aburi istoric ce șerpuiește prin sălbăticia neatinsă a Văii Vaserului.</p></div>
+      </article>
+    </div>
+
+    <div x-data="{ load: false }" class="w-full h-[26rem] rounded-3xl overflow-hidden shadow-xl border border-gold/15 relative scroll-reveal">
+      <template x-if="load">
+        <iframe title="Google Maps — Mountain Pearl" class="absolute inset-0 w-full h-full grayscale-[30%] dark:invert-[90%] dark:hue-rotate-180"
+                src="https://maps.google.com/maps?q=Pensiunea%20Mountain%20Pearl%2C%20Desesti%2C%20Maramures&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </template>
+      <div x-show="!load" class="absolute inset-0 map-placeholder flex flex-col items-center justify-center p-6 text-center">
+        <i data-lucide="map-pin" class="h-12 w-12 text-gold mb-4 animate-bounce" aria-hidden="true"></i>
+        <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white">Locația noastră</h3>
+        <p class="text-beige/75 max-w-md mt-2 font-light">Zona Turistică Izvoare nr. 10A, Desești, Maramureș, România</p>
+        <div class="flex flex-col sm:flex-row gap-3 mt-7">
+          <button type="button" @click="load = true" class="btn-gold px-6 py-3 text-xs">Afișează harta</button>
+          <a href="https://www.google.com/maps/search/?api=1&query=Pensiunea%20Mountain%20Pearl%2C%20Desesti%2C%20Maramures" target="_blank" rel="noopener noreferrer" class="btn-ghost px-6 py-3 text-xs">Deschide în Google Maps</a>
+        </div>
+        <p class="text-[11px] text-beige/45 mt-4">Harta se încarcă de la Google Maps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BOOKING ===================== -->
+<section id="booking" class="py-24 sm:py-32 bg-white dark:bg-[#1A1A1A]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto mb-12 scroll-reveal">
+      <span class="eyebrow">Rezervare Directă</span>
+      <h2 class="section-title split-text mt-3">Rezervă Fără Intermediari</h2>
+    </div>
+
+    <div class="rounded-[28px] shadow-2xl overflow-hidden border border-gold/15" x-data="bookingForm()" x-init="init()">
+      <div class="grid grid-cols-1 lg:[grid-template-columns:36%_64%]">
+
+        <!-- Summary -->
+        <aside class="bg-forest text-beige p-7 lg:p-10 order-2 lg:order-1 relative overflow-hidden">
+          <div class="absolute -right-24 -top-24 w-72 h-72 rounded-full bg-gold/10 blur-3xl" aria-hidden="true"></div>
+          <div class="lg:sticky lg:top-28 relative">
+            <span class="eyebrow !text-gold text-[11px]">Sejurul tău</span>
+            <h3 class="font-serif text-2xl xl:text-3xl font-semibold leading-tight mt-2 mb-6 text-white">Detaliile sejurului</h3>
+
+            <div class="rounded-2xl overflow-hidden mb-6 aspect-[16/10] bg-white/5 relative">
+              <template x-if="selectedRoom()"><img :src="selectedRoom().image" :alt="selectedRoom().name" class="w-full h-full object-cover"></template>
+              <div x-show="!selectedRoom()" class="absolute inset-0 flex items-center justify-center text-beige/40 text-sm">
+                <i data-lucide="bed-double" class="h-10 w-10" aria-hidden="true"></i>
+              </div>
+            </div>
+
+            <dl class="space-y-3 text-[13.5px] font-light">
+              <div class="sum-row"><dt>Cameră</dt><dd class="text-right" x-text="selectedRoom() ? selectedRoom().name : MP.t.no_room"></dd></div>
+              <div class="sum-row"><dt>Check-in</dt><dd x-text="fmtDate(checkIn)"></dd></div>
+              <div class="sum-row"><dt>Check-out</dt><dd x-text="fmtDate(checkOut)"></dd></div>
+              <div class="sum-row"><dt>Durată</dt><dd x-text="nights() ? plural(nights(), 'night') : '—'"></dd></div>
+              <div class="sum-row"><dt>Oaspeți</dt><dd x-text="plural(guests, 'guest')"></dd></div>
+              <div class="sum-row" x-show="quote()"><dt>Cazare</dt><dd x-text="money(quote()?.roomTotal)"></dd></div>
+              <div class="sum-row" x-show="breakfast" x-transition.opacity><dt>Mic dejun tradițional</dt><dd class="text-gold" x-text="'+' + money(breakfastCost())"></dd></div>
+              <div class="sum-row" x-show="spa" x-transition.opacity><dt>Spa &amp; piscină privat</dt><dd class="text-gold" x-text="'+' + money(MP.settings.spa_price)"></dd></div>
+            </dl>
+
+            <div class="mt-7 pt-6 border-t border-beige/15">
+              <p class="text-[11px] text-beige/55 uppercase tracking-[0.2em]">Total estimativ</p>
+              <p class="font-serif text-5xl text-gold mt-1 font-semibold tabular-nums"><span x-ref="totalEl" x-text="money(displayTotal)"></span></p>
+              <p class="text-[12px] text-beige/50 mt-2">Cel mai bun preț garantat la rezervarea directă.</p>
+              <p class="text-[12px] text-beige/45 mt-4 flex gap-4"><span>Check-in de la <strong class="text-beige/80 font-medium" x-text="MP.settings.checkin_time"></strong></span><span>Check-out până la <strong class="text-beige/80 font-medium" x-text="MP.settings.checkout_time"></strong></span></p>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Form / success -->
+        <div class="bg-charcoal text-beige order-1 lg:order-2">
+          <form x-show="!result" class="p-6 sm:p-8 lg:p-10 space-y-8" @submit.prevent="submit()" novalidate>
+            <!-- 1 -->
+            <fieldset>
+              <legend class="step-legend"><span>1</span>Perioada și oaspeții</legend>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="sm:col-span-2">
+                  <label for="booking-daterange" class="field-label">Check-in → Check-out</label>
+                  <div class="relative">
+                    <i data-lucide="calendar-days" class="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gold pointer-events-none" aria-hidden="true"></i>
+                    <input id="booking-daterange" type="text" x-ref="daterange" readonly placeholder="Alege perioada sejurului" class="field pl-10 cursor-pointer" :class="errors.dates && 'field--error'">
+                  </div>
+                </div>
+                <div>
+                  <span class="field-label" id="guests-label">Oaspeți</span>
+                  <div class="field flex items-center justify-between !py-1.5" role="group" aria-labelledby="guests-label">
+                    <button type="button" @click="guests = Math.max(1, guests - 1)" class="stepper" aria-label="Mai puțini oaspeți">−</button>
+                    <span class="text-white font-semibold tabular-nums" x-text="guests" aria-live="polite"></span>
+                    <button type="button" @click="guests = Math.min(maxGuests, guests + 1)" class="stepper" aria-label="Mai mulți oaspeți">+</button>
+                  </div>
+                </div>
+              </div>
+              <p x-show="guests >= maxGuests" x-cloak class="text-[12px] text-beige/50 mt-2">Grup mai mare? Rezervă fiecare cameră separat sau sună-ne.</p>
+            </fieldset>
+
+            <!-- 2 -->
+            <fieldset>
+              <legend class="step-legend"><span>2</span>Alege camera</legend>
+              <p class="text-[12.5px] text-beige/50 mb-3 flex items-center gap-2" aria-live="polite">
+                <template x-if="loading"><span class="inline-flex items-center gap-2"><span class="spinner"></span>Verificăm disponibilitatea…</span></template>
+                <template x-if="!loading && !hasDates()"><span>Alege datele pentru a vedea disponibilitatea și prețul total.</span></template>
+              </p>
+              <div class="grid grid-cols-2 xl:grid-cols-3 gap-2.5 sm:gap-3">
+                <template x-for="r in MP.rooms" :key="r.slug">
+                  <button type="button" @click="pick(r)" :disabled="!roomOk(r)" :aria-pressed="(room === r.slug).toString()"
+                          class="room-option" :class="{ 'room-option--active': room === r.slug, 'room-option--off': !roomOk(r) }">
+                    <span class="room-option__check" aria-hidden="true">
+                      <svg x-show="room === r.slug" class="w-2.5 h-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    </span>
+                    <img :src="r.image" alt="" class="room-option__img" loading="lazy">
+                    <span class="block text-[13.5px] font-semibold text-white mt-2.5 leading-snug pr-5" x-text="r.name"></span>
+                    <span class="block text-[11.5px] text-beige/50 mt-0.5" x-text="MP.t.up_to + ' ' + r.capacity + ' ' + MP.t.guests_short"></span>
+                    <span class="block text-[13px] mt-1.5" :class="roomOk(r) ? 'text-gold font-semibold' : 'text-red-300/80'" x-text="roomLine(r)"></span>
+                  </button>
+                </template>
+              </div>
+            </fieldset>
+
+            <!-- 3 -->
+            <fieldset>
+              <legend class="step-legend"><span>3</span>Servicii opționale</legend>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <label class="extra">
+                  <span class="text-[13px] leading-snug"><i data-lucide="coffee" class="inline h-4 w-4 text-gold mr-1.5 -mt-0.5" aria-hidden="true"></i>Mic dejun tradițional maramureșean
+                    <span class="block text-beige/45 text-[12px] mt-0.5" x-text="'+' + money(MP.settings.breakfast_price) + ' ' + MP.t.per_person_day"></span></span>
+                  <input type="checkbox" x-model="breakfast" class="sr-only"><span class="mp-switch" aria-hidden="true"></span>
+                </label>
+                <label class="extra">
+                  <span class="text-[13px] leading-snug"><i data-lucide="sparkles" class="inline h-4 w-4 text-gold mr-1.5 -mt-0.5" aria-hidden="true"></i>Slot privat Spa &amp; Piscină, 2 ore
+                    <span class="block text-beige/45 text-[12px] mt-0.5" x-text="'+' + money(MP.settings.spa_price) + ' ' + MP.t.flat"></span></span>
+                  <input type="checkbox" x-model="spa" class="sr-only"><span class="mp-switch" aria-hidden="true"></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- 4 -->
+            <fieldset>
+              <legend class="step-legend"><span>4</span>Datele tale</legend>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div><label for="b-name" class="field-label">Nume complet</label>
+                  <input id="b-name" type="text" x-model.trim="name" autocomplete="name" maxlength="120" class="field" :class="errors.fields && !name && 'field--error'"></div>
+                <div><label for="b-phone" class="field-label">Telefon</label>
+                  <input id="b-phone" type="tel" x-model.trim="phone" autocomplete="tel" maxlength="30" class="field" :class="errors.fields && !phoneValid() && 'field--error'"></div>
+                <div><label for="b-email" class="field-label">Adresă de e-mail</label>
+                  <input id="b-email" type="email" x-model.trim="email" autocomplete="email" maxlength="160" class="field" :class="errors.fields && !emailValid() && 'field--error'"></div>
+              </div>
+              <div class="mt-3"><label for="b-msg" class="field-label">Mesaj <span class="normal-case font-normal text-beige/40">(opțional)</span></label>
+                <textarea id="b-msg" rows="2" x-model="message" maxlength="1000" placeholder="Ora estimată a sosirii, cerințe speciale…" class="field resize-none"></textarea></div>
+              <input type="text" x-model="website" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+              <label class="flex items-start gap-3 mt-4 text-[12.5px] text-beige/65 cursor-pointer">
+                <input type="checkbox" x-model="consent" class="mt-0.5 accent-[#C8A96A] w-4 h-4 shrink-0">
+                <span>Sunt de acord cu <a href="./privacy.html" target="_blank" class="text-gold underline-offset-2 hover:underline">Politica de confidențialitate</a> și <a href="./terms.html" target="_blank" class="text-gold underline-offset-2 hover:underline">Termenii și condițiile</a>.</span>
+              </label>
+            </fieldset>
+
+            <div class="space-y-1" aria-live="assertive">
+              <p x-show="errors.dates" x-cloak class="form-error">Te rugăm să alegi perioada sejurului.</p>
+              <p x-show="errors.room" x-cloak class="form-error">Te rugăm să alegi o cameră disponibilă.</p>
+              <p x-show="errors.fields" x-cloak class="form-error">Completează numele, un telefon valid și o adresă de e-mail validă.</p>
+              <p x-show="errors.consent" x-cloak class="form-error">Te rugăm să accepți politica de confidențialitate.</p>
+              <p x-show="serverError" x-cloak class="form-error" x-text="serverError"></p>
+            </div>
+
+            <div>
+              <button type="submit" :disabled="submitting" class="btn-gold w-full py-4 text-sm rounded-xl disabled:opacity-60 disabled:cursor-wait">
+                <span x-show="!submitting">Trimite cererea de rezervare</span>
+                <span x-show="submitting" x-cloak class="inline-flex items-center gap-2"><span class="spinner spinner--dark"></span>Se trimite…</span>
+              </button>
+              <p class="text-center text-[12px] text-beige/45 mt-3 flex items-center justify-center gap-1.5"><i data-lucide="shield-check" class="h-3.5 w-3.5 text-gold" aria-hidden="true"></i>Nu se face nicio plată acum. Confirmăm în cel mult 24 de ore.</p>
+            </div>
+          </form>
+
+          <!-- Success -->
+          <div x-show="result" x-cloak x-transition class="p-8 sm:p-12 lg:p-16 min-h-[560px] flex flex-col items-center justify-center text-center" role="status">
+            <div class="success-ring mb-8"><svg viewBox="0 0 52 52" class="w-16 h-16"><circle cx="26" cy="26" r="24" fill="none" stroke="#C8A96A" stroke-width="2" class="success-circle"/><path fill="none" stroke="#C8A96A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M15 27l7 7 15-15" class="success-check"/></svg></div>
+            <template x-if="!result?.static"><div>
+            <h3 class="font-serif text-3xl sm:text-4xl text-white">Cererea a fost trimisă!</h3>
+            <p class="text-beige/70 mt-4 max-w-md leading-relaxed">Mulțumim! Am primit cererea ta și revenim cu confirmarea în cel mult 24 de ore.</p>
+            </div></template>
+            <template x-if="result?.static"><div class="flex flex-col items-center">
+              <h3 class="font-serif text-3xl sm:text-4xl text-white">Aproape gata!</h3>
+              <p class="text-beige/70 mt-4 max-w-md leading-relaxed">Trimite-ne cererea cu un clic. Mesajul este deja completat cu toate detaliile, iar noi confirmăm disponibilitatea în cel mult 24 de ore.</p>
+              <div class="flex flex-col sm:flex-row gap-3 mt-8 w-full sm:w-auto">
+                <a :href="result.mailto" class="btn-gold px-6 py-4 text-xs rounded-xl">Trimite pe e-mail</a>
+                <a :href="result.wa" target="_blank" rel="noopener" class="btn-ghost px-6 py-4 text-xs rounded-xl">Trimite pe WhatsApp</a>
+              </div>
+              <p class="text-[12px] text-beige/45 mt-4">Disponibilitatea finală este confirmată de noi.</p>
+            </div></template>
+            <div x-show="result?.ref" class="mt-8 px-8 py-5 rounded-2xl border border-gold/30 bg-gold/5">
+              <p class="text-[11px] uppercase tracking-[0.25em] text-beige/50">Numărul rezervării</p>
+              <p class="font-serif text-3xl text-gold mt-1 tracking-wider" x-text="result?.ref"></p>
+            </div>
+            <button type="button" @click="reset()" class="mt-8 text-sm text-beige/60 hover:text-gold underline underline-offset-4">Fă o altă rezervare</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="py-24 sm:py-32 bg-beige dark:bg-charcoal text-charcoal dark:text-beige transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16">
+    <div class="lg:col-span-5 space-y-9 scroll-reveal">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2 class="section-title split-text mt-3 !text-left">Să începem povestea</h2>
+      </div>
+      <ul class="space-y-6">
+        <li class="contact-item"><span class="contact-icon"><i data-lucide="map-pin" class="h-5 w-5" aria-hidden="true"></i></span>
+          <div><h3 class="contact-title">Locație</h3><p class="contact-text">Zona Turistică Izvoare nr. 10A, Desești, Maramureș, România</p></div></li>
+        <li class="contact-item"><span class="contact-icon"><i data-lucide="phone" class="h-5 w-5" aria-hidden="true"></i></span>
+          <div><h3 class="contact-title">Telefon direct</h3><a href="tel:+40739866600" class="contact-text hover:text-gold transition-colors">+40 739 866 600</a></div></li>
+        <li class="contact-item"><span class="contact-icon"><i data-lucide="mail" class="h-5 w-5" aria-hidden="true"></i></span>
+          <div><h3 class="contact-title">Adresă de e-mail</h3><a href="mailto:office@mountainpearl.ro" class="contact-text text-gold hover:underline">office@mountainpearl.ro</a></div></li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-7 bg-white dark:bg-[#222] p-7 sm:p-10 rounded-[28px] shadow-xl border border-gold/10 scroll-reveal" x-data="contactForm()">
+      <h3 class="font-serif text-2xl sm:text-3xl font-semibold mb-7 text-forest dark:text-white">Trimite-ne un mesaj</h3>
+      <form @submit.prevent="submit()" class="space-y-5" x-show="!sent">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div><label for="c-name" class="field-label !text-charcoal/60 dark:!text-beige/60">Nume complet</label>
+            <input id="c-name" type="text" x-model.trim="name" required maxlength="120" autocomplete="name" class="field field--light"></div>
+          <div><label for="c-email" class="field-label !text-charcoal/60 dark:!text-beige/60">Adresă de e-mail</label>
+            <input id="c-email" type="email" x-model.trim="email" required maxlength="160" autocomplete="email" class="field field--light"></div>
+        </div>
+        <div><label for="c-msg" class="field-label !text-charcoal/60 dark:!text-beige/60">Mesaj</label>
+          <textarea id="c-msg" rows="5" x-model="message" required maxlength="3000" class="field field--light resize-none"></textarea></div>
+        <input type="text" x-model="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <p x-show="error" x-cloak class="form-error" x-text="error"></p>
+        <button type="submit" :disabled="submitting" class="btn-forest px-8 py-4 text-xs w-full sm:w-auto disabled:opacity-60">
+          <span x-show="!submitting">Trimite mesajul</span><span x-show="submitting" x-cloak>Se trimite…</span>
+        </button>
+      </form>
+      <div x-show="sent" x-cloak x-transition class="py-14 text-center" role="status">
+        <i data-lucide="mail-check" class="h-12 w-12 text-gold mx-auto mb-4" aria-hidden="true"></i>
+        <p class="font-serif text-2xl text-forest dark:text-white">Mulțumim! Mesajul tău a fost trimis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="bg-forest text-beige pt-20 pb-28 sm:pb-12 relative overflow-hidden">
+  <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/50 to-transparent" aria-hidden="true"></div>
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">
+    <div class="space-y-4">
+      <span class="font-serif text-3xl font-bold text-gold">Mountain Pearl</span>
+      <p class="text-sm text-beige/60 leading-relaxed font-light">Pensiune de tip boutique axată pe relaxare și wellness, situată în zona turistică montană Izvoare, Maramureș.</p>
+      <div class="lang-switch inline-flex mt-2" role="group" aria-label="Limba">
+        <a href="./" hreflang="ro" lang="ro" class="is-active">Română</a>
+        <a href="./en/" hreflang="en" lang="en" class="">English</a>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h4 class="footer-h">Navigare</h4>
+      <ul class="space-y-2 text-sm text-beige/80 font-light">
+        <li><a href="#about" class="hover:text-gold">Despre noi</a></li>
+        <li><a href="#rooms" class="hover:text-gold">Camere</a></li>
+        <li><a href="#spa" class="hover:text-gold">Wellness Spa</a></li>
+        <li><a href="#dining" class="hover:text-gold">Restaurant</a></li>
+        <li><a href="#gallery" class="hover:text-gold">Galerie</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="footer-h">Descoperă Mountain Pearl</h4>
+      <ul class="space-y-3 text-sm text-beige/80 font-light">
+        <li><a href="#about" class="footer-star group"><span>✦</span>Povestea pensiunii</a></li>
+        <li><a href="#rooms" class="footer-star group"><span>✦</span>Camere &amp; Suite</a></li>
+        <li><a href="#attractions" class="footer-star group"><span>✦</span>Experiențe în Maramureș</a></li>
+        <li><a href="#booking" class="footer-star group"><span>✦</span>Rezervă direct</a></li>
+        <li><a href="#contact" class="footer-star group"><span>✦</span>Contact &amp; locație</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="footer-h">Legal</h4>
+      <ul class="space-y-2 text-sm text-beige/80 font-light">
+        <li><a href="./privacy.html" class="hover:text-gold">Politica de confidențialitate</a></li>
+        <li><a href="./terms.html" class="hover:text-gold">Termenii și condițiile</a></li>
+        <li><a href="https://anpc.ro/ce-este-sal/" target="_blank" rel="noopener noreferrer" class="hover:text-gold">ANPC — SAL</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-beige/50">
+    <p>&copy; 2026 Pensiunea Mountain Pearl. Toate drepturile rezervate.</p>
+    <p class="font-light">Desești, Maramureș, România</p>
+  </div>
+</footer>
+
+<!-- Mobile sticky booking bar -->
+<div x-show="showMobileBar" x-cloak x-transition:enter="transition ease-out duration-300" x-transition:enter-start="translate-y-full" x-transition:enter-end="translate-y-0"
+     x-transition:leave="transition ease-in duration-200" x-transition:leave-start="translate-y-0" x-transition:leave-end="translate-y-full"
+     class="sm:hidden fixed bottom-0 inset-x-0 z-40 p-3 pb-[max(.75rem,env(safe-area-inset-bottom))] bg-forest/95 backdrop-blur-md border-t border-gold/20 flex items-center justify-between gap-3">
+  <div class="text-beige leading-tight pl-1"><span class="block text-[10px] uppercase tracking-[0.2em] text-beige/60">de la</span>
+    <span class="font-serif text-xl text-gold">€90</span> <span class="text-xs text-beige/60">/ noapte</span></div>
+  <a href="#booking" class="btn-gold px-6 py-3 text-xs">Rezervă acum</a>
+</div>
+</body>
+</html>
